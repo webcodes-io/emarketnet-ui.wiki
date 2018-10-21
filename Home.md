@@ -19,8 +19,13 @@ The emarketnet is online store that has few pages for buyer and seller:
 - Get all payment methods
 
 ### Seller page (requires permission / role check):
-Seller has the same functionalities as a buyer and has one extra:
-- create new product
+Login as a seller requires back end verification.
+Seller has to be logged-in and has JWT token for verification
+#### Seller has one extra page:
+
+| #   | Page name              | If requires login and permission check   |
+| --- |:-----------------| :----------------------|
+| 1 | create new product | YES |
 
 ## Create product description:
 ### Has two steps:
