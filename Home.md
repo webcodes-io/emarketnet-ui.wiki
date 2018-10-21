@@ -3,10 +3,20 @@
 The emarketnet is online store that has few pages for buyer and seller:
 
 ### Buyer pages (do not require permission /role check):
-- product search results
-- product details
+- Register a new user
+- Login a user
+- Get all products (list of products on search results page)
+- Get a product details (when you select and click on an item from search results page)
+- Get all products in order
+- Checkout products in shopping cart
+
+### Buyer other functionalities
+- Obtain orderNumber
+- Add item to the order
+- Get all payment methods
 
 ### Seller page (requires permission / role check):
+Seller has the same functionalities as a buyer and has one extra:
 - create new product
 
 ## Create product description:
