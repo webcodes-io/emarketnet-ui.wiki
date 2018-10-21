@@ -51,11 +51,11 @@ POST request:
           "image": "4AAQSkZJRgABAQAAAQABAAD/.../2wCEAAkGBxAQEA4OEBAPDw4PDQ8PDg4ODg8NDQ8"
       }'
 
-Response object: 
-{
-    "name": "javascript book",
-    "description": "java tutorial",
-    "price": 59.99,
-    "id": 1248
-}
+    Response object: 
+     {
+       "name": "javascript book",
+       "description": "java tutorial",
+       "price": 59.99,
+       "id": 1248
+     }
 ```
