@@ -41,7 +41,6 @@ Seller has to be logged-in and has JWT token for verification
 ### API interaction
 ```
 POST request:
-    'create-product'
     -H 'Content-Type: application/json' 
     -H 'Authorization: Bearer ${token}' 
     -d '{
