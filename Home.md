@@ -10,6 +10,15 @@ The emarketnet is online store that has few pages for buyer and seller:
 - Get all products in order
 - Checkout products in shopping cart
 
+| #   | Page name              | If requires login and permission check   |
+| --- |:-----------------| :----------------------|
+| 1 | Register a new user | NO |
+| 2 | Login a user | YES |
+| 3 | Get all products (list of products on search results page) | NO |
+| 4 | Get a product details (when you select and click on an item from search results page) | NO |
+| 5 | Get all products in order | NO |
+| 6 | Checkout products in shopping cart | YES |
+
 ### Buyer other functionalities
 - Obtain orderNumber
 - Add item to the order
@@ -21,8 +30,8 @@ Seller has the same functionalities as a buyer and has one extra:
 
 ## Create product description:
 ### Has two steps:
- - upload images
- - input of product name, description and price
+ - input of product name, description and price (required fields) 
+ - upload images (not required field )
 
 ### API interaction
 ```
