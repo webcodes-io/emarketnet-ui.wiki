@@ -21,11 +21,17 @@ The emarketnet is online store that has few pages for buyer and seller:
 ### Seller page (requires permission / role check):
 Login as a seller requires back end verification.
 Seller has to be logged-in and has JWT token for verification
-#### Seller has one extra page:
+#### Seller has one extra page (p.7):
 
 | #   | Page name              | If requires login and permission check   |
 | --- |:-----------------| :----------------------|
-| 1 | create new product | YES |
+| 1 | Register a new user | YES |
+| 2 | Login a user | YES |
+| 3 | Get all products (list of products on search results page) | YES |
+| 4 | Get a product details (when you select and click on an item from search results page) | YES |
+| 5 | Get all products in order | YES |
+| 6 | Checkout products in shopping cart | YES |
+| 7 | create new product | YES |
 
 ## Create product description:
 ### Has two steps:
