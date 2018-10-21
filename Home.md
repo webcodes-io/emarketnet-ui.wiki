@@ -40,7 +40,7 @@ Seller has to be logged-in and has JWT token for verification
 
 ### API interaction
 ```
-POST 
+POST request:
     'create-product'
     -H 'Content-Type: application/json' 
     -H 'Authorization: Bearer ${token}' 
@@ -50,4 +50,12 @@ POST
           "price": "9.99", 
           "image": "4AAQSkZJRgABAQAAAQABAAD/.../2wCEAAkGBxAQEA4OEBAPDw4PDQ8PDg4ODg8NDQ8"
       }'
+
+Response object: 
+{
+    "name": "javascript book",
+    "description": "java tutorial",
+    "price": 59.99,
+    "id": 1248
+}
 ```
