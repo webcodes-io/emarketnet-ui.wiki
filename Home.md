@@ -3,12 +3,6 @@
 The emarketnet is online store that has few pages for buyer and seller:
 
 ### Buyer pages (do not require permission /role check):
-- Register a new user
-- Login a user
-- Get all products (list of products on search results page)
-- Get a product details (when you select and click on an item from search results page)
-- Get all products in order
-- Checkout products in shopping cart
 
 | #   | Page name              | If requires login and permission check   |
 | --- |:-----------------| :----------------------|
